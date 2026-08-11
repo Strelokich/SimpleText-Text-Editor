@@ -1,0 +1,27 @@
+ai_hub/
+│
+├── main.py
+│
+├── ui/
+│   ├── sidebar.py
+│   ├── chat.py
+│   ├── message.py
+│   ├── settings.py
+│   └── dialogs.py
+│
+├── ai/
+│   ├── base.py
+│   ├── openai_provider.py
+│   ├── gemini_provider.py
+│   └── claude_provider.py
+│
+├── database/
+│   ├── database.py
+│   └── models.py
+│
+├── services/
+│   ├── chat_service.py
+│   └── group_service.py
+│
+└── assets/
+    └── icons/
